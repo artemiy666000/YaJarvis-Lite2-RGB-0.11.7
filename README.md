@@ -39,7 +39,7 @@ To roll back: stop music/dialogue, disable the effect, upload the saved original
 
 ## Verification status
 
-The [community ARM64 binary](https://github.com/artemiy666000/YaJarvis-Lite2-RGB-0.11.7/releases/tag/v0.11.7-lite2-rgb) passed the physical Lite 2 playback/pause smoke: all nine RGB channels changed during music, then returned to zero when paused. Fresh full tests for 0.11.7 are still pending. Build uses the documented low-memory Cargo profile. This is not an official YaJarvis release; do not upload on other models.
+The [community ARM64 binary](https://github.com/artemiy666000/YaJarvis-Lite2-RGB-0.11.7/releases/tag/v0.11.7-lite2-rgb) passed the physical Lite 2 playback/pause smoke: all nine RGB channels changed during music, then returned to zero when paused. Fresh full native tests for the exact v0.11.7 patch passed 854/854 (850 unit, 4 integration). Build uses the documented low-memory Cargo profile. This is not an official YaJarvis release; do not upload on other models.
 
 See `VERIFICATION.txt` for independent static and build/test evidence. A native test run does not establish physical speaker behavior; when sharing a hardware result, record the exact core SHA and distinguish this version from earlier ones. This patch is a proposal for review, not an upstream approval of hardware coverage.
 
