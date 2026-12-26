@@ -1,0 +1,8 @@
+Source candidate status at archive creation (v0.11.7):
+- Official base tag verified from upstream Git: 3afeeed0eaf8e0d36cbf8d46964133c4bae3f087.
+- All four upstream patch target files are unchanged between v0.11.6 and v0.11.7.
+- Source patch byte-identical to the verified v0.11.6 patch (SHA256 2bcf6a64429a04a1fdac5c267c2728e87f511ce53a56f415d40105e773216b60).
+- Direct git apply --check, apply, git diff --check and independent clean Git index apply check passed on exact v0.11.7.
+- Previous clean v0.11.6 full default-feature native test result: 828/828; this is prior-version evidence only.
+- New v0.11.7 UI build completed. ARM64 release build and fresh native test run pending at this archive creation; do not claim passed until verified.
+- Physical v0.11.7 hardware validation pending; no device access in this source preparation.
